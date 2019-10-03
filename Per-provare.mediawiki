@@ -1,0 +1,15 @@
+== mediawiki ==
+
+pare abbastanza scarno
+
+Text before
+----
+Text after
+
+
+
+
+{|
+| 1 || 2 || 3 ||-
+| 6 || 5 || 4 ||-
+|}
